@@ -12,7 +12,18 @@ const Index = () => {
        
         <div className="w-full lg:w-1/2 flex items-center justify-center order-2 lg:order-1">
           <div className="w-full max-w-md lg:max-w-none">
-            <GeometricPattern />
+              <div className="relative w-full h-full flex items-center justify-center">
+              <video
+                className="w-full h-full max-w-96 max-h-96 object-contain"
+                autoPlay
+                loop
+                muted
+                playsInline
+              >
+                <source src="/lion-video.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
           </div>
         </div>
 
